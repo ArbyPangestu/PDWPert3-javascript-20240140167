@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attack on Titan | Arby Pangestu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="bg-image">
+        <img src="Attack on Titan (view).jpg" alt="AoT Background">
+    </div>
+    <div class="overlay"></div>
+
+    <div class="glass-container">
+        
+        <div class="video-section">
+            <div class="video-box">
+                <video id="aot-video" src="IMG_5197.MP4" autoplay loop muted playsinline></video>
+            </div>
+            <button id="unmute-btn" onclick="toggleMute()" class="btn-sound">🔊 Hidupkan Suara Video</button>
+        </div>
+        
+        <div class="content-box">
+            <h1>Shingeki no Kyojin</h1>
+            <p class="subtitle">"If you win, you live. If you lose, you die. If you don't fight, you can't win."</p>
+
+            <div class="assignment-area">
+                <p class="label-waktu">Waktu Akses Sistem Pertahanan:</p>
+                <div id="tanggal" class="date-text"></div>
+                
+                <div class="button-group">
+                    <button class="btn-primary" onclick="tampil()">Try It</button>
+                    <button class="btn-secondary" onclick="show()">Kenalan Yuk</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        alert("Sasageyo! Selamat datang di markas Survey Corps karya Arby Pangestu.");
+    </script>
+    <script src="script.js"></script>
+
+</body>
+</html>
